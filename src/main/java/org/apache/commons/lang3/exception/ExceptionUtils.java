@@ -409,7 +409,7 @@ public class ExceptionUtils {
             final String token = frames.nextToken();
             // Determine if the line starts with "<whitespace>at"
             final int at = token.indexOf("at");
-            if (at != NOT_FOUND && token.substring(0, at).trim().isEmpty()) {
+            if (at != NOT_FOUND && token.substring(0, at).isBlank()) {
                 traceStarted = true;
                 list.add(token);
             } else if (traceStarted) {

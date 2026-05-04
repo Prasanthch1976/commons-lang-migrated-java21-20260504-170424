@@ -36,7 +36,7 @@ import org.apache.commons.lang3.math.NumberUtils;
  */
 public class BooleanUtils {
 
-    private static final List<Boolean> BOOLEAN_LIST = Collections.unmodifiableList(Arrays.asList(Boolean.FALSE, Boolean.TRUE));
+    private static final List<Boolean> BOOLEAN_LIST = List.of(Boolean.FALSE, Boolean.TRUE);
 
     /**
      * The false String {@code "false"}.

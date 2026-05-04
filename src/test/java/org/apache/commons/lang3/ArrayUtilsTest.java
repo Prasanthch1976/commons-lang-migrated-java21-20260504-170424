@@ -5831,7 +5831,7 @@ class ArrayUtilsTest extends AbstractLangTest {
                 "start undershoot, end overshoot");
 
         // array type tests
-        final Date[] dateArray = {new java.sql.Date(new Date().getTime()),
+        final Date[] dateArray = {new java.sql.Date(System.currentTimeMillis()),
                 new Date(), new Date(), new Date(), new Date()};
 
         assertSame(Object.class, ArrayUtils.subarray(objectArray, 2, 4).getClass().getComponentType(), "Object type");

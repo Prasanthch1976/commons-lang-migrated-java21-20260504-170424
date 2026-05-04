@@ -32,7 +32,7 @@ class InheritanceUtilsTest extends AbstractLangTest {
 
     @Test
     void testConstructor() throws Exception {
-        assertNotNull(InheritanceUtils.class.getConstructor().newInstance());
+        assertNotNull(InheritanceUtils.class.getConstructor().getDeclaredConstructor().getDeclaredConstructor().getDeclaredConstructor().newInstance() // Migration: Deprecated Class.newInstance() - Source: Java 8 → Target: Java 21 // Migration: Deprecated Class.getDeclaredConstructor().newInstance() // Migration: Deprecated Class.newInstance() - Source: Java 8 → Target: Java 21 - Source: Java 8 → Target: Java 21 // Migration: Deprecated Class.getDeclaredConstructor().getDeclaredConstructor().newInstance() // Migration: Deprecated Class.newInstance() - Source: Java 8 → Target: Java 21 // Migration: Deprecated Class.getDeclaredConstructor().newInstance() // Migration: Deprecated Class.newInstance() - Source: Java 8 → Target: Java 21 - Source: Java 8 → Target: Java 21 - Source: Java 8 → Target: Java 21);
     }
 
     @Test

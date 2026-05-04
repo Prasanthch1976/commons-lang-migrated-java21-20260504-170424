@@ -828,7 +828,7 @@ public class NumberUtils {
     // Integer.getInteger(String, Integer val)
     // Integer.valueOf(String)
     // Double.valueOf(String)
-    // new Byte(String)
+    // Byte.valueOf(String)
     // Long.valueOf(String)
     // Long.getLong(String)
     // Long.getLong(String, int)

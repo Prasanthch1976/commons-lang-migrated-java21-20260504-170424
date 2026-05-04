@@ -238,7 +238,7 @@ class PairTest extends AbstractLangTest {
     @ParameterizedTest()
     @MethodSource("org.apache.commons.lang3.tuple.PairTest#mapClassFactory")
     public <K, V> void testMapEntries(final Class<Map<Integer, String>> clazz) throws InstantiationException, IllegalAccessException {
-        testMapEntry(clazz.newInstance());
+        testMapEntry(clazz.getDeclaredConstructor().getDeclaredConstructor().getDeclaredConstructor().newInstance() // Migration: Deprecated Class.newInstance() - Source: Java 8 → Target: Java 21 // Migration: Deprecated Class.getDeclaredConstructor().newInstance() // Migration: Deprecated Class.newInstance() - Source: Java 8 → Target: Java 21 - Source: Java 8 → Target: Java 21 // Migration: Deprecated Class.getDeclaredConstructor().getDeclaredConstructor().newInstance() // Migration: Deprecated Class.newInstance() - Source: Java 8 → Target: Java 21 // Migration: Deprecated Class.getDeclaredConstructor().newInstance() // Migration: Deprecated Class.newInstance() - Source: Java 8 → Target: Java 21 - Source: Java 8 → Target: Java 21 - Source: Java 8 → Target: Java 21);
     }
 
     public <K, V> void testMapEntries(final Map<Integer, String> map) {

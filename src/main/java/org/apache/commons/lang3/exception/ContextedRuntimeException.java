@@ -40,7 +40,7 @@ import org.apache.commons.lang3.tuple.Pair;
  * <pre>
  *   try {
  *     ...
- *   } catch (Exception e) {
+ *   } catch (Exception e) { // TODO: Consider catching specific exception types
  *     throw new ContextedRuntimeException("Error posting account transaction", e)
  *          .addContextValue("Account Number", accountNumber)
  *          .addContextValue("Amount Posted", amountPosted)
@@ -56,7 +56,7 @@ import org.apache.commons.lang3.tuple.Pair;
  *     ...
  *   } catch (ContextedRuntimeException e) {
  *     throw e.setContextValue("Transaction Id", transactionId);
- *   } catch (Exception e) {
+ *   } catch (Exception e) { // TODO: Consider catching specific exception types
  *     if (e instanceof ExceptionContext) {
  *       e.setContextValue("Transaction Id", transactionId);
  *     }
